@@ -42,6 +42,3 @@ Report Screen
 
 
 
-* Buy me a Coffee. ☕️ 
-   
-   <a href="https://www.paypal.me/imrankst1221" target="_blank"><img src="https://www.paypalobjects.com/webstatic/i/logo/rebrand/ppcom.svg" width="100" height="40" style="margin-bottom:-15px;"></a> 
